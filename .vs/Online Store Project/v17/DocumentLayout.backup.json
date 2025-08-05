@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\webapplication3\\main\\home\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|solutionrelative:webapplication3\\main\\home\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|d:\\yassin bassam\\projects\\websites\\online store v2\\webapplication3\\main\\cart\\cart_app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|solutionrelative:webapplication3\\main\\cart\\cart_app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\webapplication3\\main\\cart\\cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|solutionrelative:webapplication3\\main\\cart\\cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\webapplication3\\main\\cart\\cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|solutionrelative:webapplication3\\main\\cart\\cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\webapplication3\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|solutionrelative:webapplication3\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\webapplication3\\main\\register\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|solutionrelative:webapplication3\\main\\register\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\webapplication3\\main\\login\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|solutionrelative:webapplication3\\main\\login\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\webapplication3\\main\\cart\\cart_styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|solutionrelative:webapplication3\\main\\cart\\cart_styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\webapplication3\\main\\register\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0F6DCD7-9CF5-4B27-B848-94393A41D564}|WebApplication3\\Online Store Project.csproj|solutionrelative:webapplication3\\main\\register\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "cart.aspx",
+              "DocumentMoniker": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Cart\\cart.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\Main\\Cart\\cart.aspx",
+              "ToolTip": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Cart\\cart.aspx",
+              "RelativeToolTip": "WebApplication3\\Main\\Cart\\cart.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-05T18:55:35.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "cart.aspx.cs",
+              "DocumentMoniker": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Cart\\cart.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Main\\Cart\\cart.aspx.cs",
+              "ToolTip": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Cart\\cart.aspx.cs",
+              "RelativeToolTip": "WebApplication3\\Main\\Cart\\cart.aspx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T19:46:37.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "cart_styles.css",
+              "DocumentMoniker": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Cart\\cart_styles.css",
+              "RelativeDocumentMoniker": "WebApplication3\\Main\\Cart\\cart_styles.css",
+              "ToolTip": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Cart\\cart_styles.css",
+              "RelativeToolTip": "WebApplication3\\Main\\Cart\\cart_styles.css",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAQwGIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-01-05T19:02:19.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "cart_app.js",
+              "DocumentMoniker": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Cart\\cart_app.js",
+              "RelativeDocumentMoniker": "WebApplication3\\Main\\Cart\\cart_app.js",
+              "ToolTip": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Cart\\cart_app.js",
+              "RelativeToolTip": "WebApplication3\\Main\\Cart\\cart_app.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-01-05T21:06:41.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "register.aspx.cs",
+              "DocumentMoniker": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Register\\register.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Main\\Register\\register.aspx.cs",
+              "ToolTip": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Register\\register.aspx.cs",
+              "RelativeToolTip": "WebApplication3\\Main\\Register\\register.aspx.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwCwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T19:38:30.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "register.aspx",
+              "DocumentMoniker": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Register\\register.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\Main\\Register\\register.aspx",
+              "ToolTip": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Register\\register.aspx",
+              "RelativeToolTip": "WebApplication3\\Main\\Register\\register.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-03T20:13:55.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "login.aspx",
+              "DocumentMoniker": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Login\\login.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\Main\\Login\\login.aspx",
+              "ToolTip": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Login\\login.aspx",
+              "RelativeToolTip": "WebApplication3\\Main\\Login\\login.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-05T17:35:47.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "home.aspx",
+              "DocumentMoniker": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Home\\home.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\Main\\Home\\home.aspx",
+              "ToolTip": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Main\\Home\\home.aspx",
+              "RelativeToolTip": "WebApplication3\\Main\\Home\\home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-05T08:41:21.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Web.config",
+              "RelativeDocumentMoniker": "WebApplication3\\Web.config",
+              "ToolTip": "D:\\Yassin Bassam\\Projects\\Websites\\Online Store V2\\WebApplication3\\Web.config",
+              "RelativeToolTip": "WebApplication3\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-01-05T19:42:02.934Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
